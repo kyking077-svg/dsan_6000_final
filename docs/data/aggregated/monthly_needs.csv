@@ -1,0 +1,241 @@
+month,household_type,immediate_need,need_count
+2026-04-01,Young adult,meals,606
+2026-03-01,Single adult,phone access,4483
+2026-10-01,Family with children,laundry access,1316
+2026-02-01,Family with children,meals,608
+2026-09-01,Young adult,identification replacement,665
+2026-10-01,Single adult,identification replacement,4361
+2026-10-01,Single adult,meals,4321
+2026-07-01,Single adult,identification replacement,4402
+2026-04-01,Young adult,laundry access,580
+2026-07-01,Family with children,transportation assistance,1289
+2026-08-01,Young adult,meals,638
+2026-09-01,Family with children,hygiene supplies,1253
+2026-02-01,Single adult,identification replacement,2116
+2026-10-01,Family with children,identification replacement,1306
+2026-07-01,Family with children,laundry access,1300
+2026-08-01,Single adult,meals,4453
+2026-04-01,Family with children,benefits screening,1217
+2026-02-01,Family with children,laundry access,599
+2026-03-01,Family with children,identification replacement,1202
+2026-07-01,Single adult,transportation assistance,4409
+2026-05-01,Family with children,hygiene supplies,1288
+2026-09-01,Young adult,phone access,627
+2026-09-01,Young adult,clothing,660
+2026-04-01,Single adult,hygiene supplies,4239
+2026-05-01,Family with children,clothing,1291
+2026-06-01,Family with children,meals,1155
+2026-04-01,Single adult,clothing,4368
+2026-02-01,Single adult,meals,2230
+2026-05-01,Family with children,identification replacement,1271
+2026-08-01,Family with children,identification replacement,1250
+2026-03-01,Single adult,transportation assistance,4440
+2026-02-01,Family with children,hygiene supplies,602
+2026-06-01,Family with children,hygiene supplies,1184
+2026-09-01,Family with children,phone access,1245
+2026-10-01,Young adult,phone access,673
+2026-04-01,Young adult,hygiene supplies,569
+2026-08-01,Young adult,clothing,599
+2026-04-01,Family with children,hygiene supplies,1210
+2026-10-01,Young adult,clothing,619
+2026-09-01,Young adult,transportation assistance,598
+2026-10-01,Young adult,benefits screening,686
+2026-08-01,Single adult,clothing,4433
+2026-07-01,Young adult,phone access,629
+2026-07-01,Young adult,hygiene supplies,621
+2026-02-01,Young adult,transportation assistance,311
+2026-11-01,Single adult,benefits screening,1553
+2026-08-01,Family with children,meals,1286
+2026-03-01,Family with children,meals,1231
+2026-03-01,Young adult,transportation assistance,624
+2026-05-01,Young adult,phone access,674
+2026-11-01,Young adult,hygiene supplies,223
+2026-09-01,Young adult,laundry access,637
+2026-10-01,Single adult,laundry access,4254
+2026-03-01,Young adult,benefits screening,663
+2026-10-01,Family with children,hygiene supplies,1301
+2026-06-01,Young adult,hygiene supplies,599
+2026-05-01,Young adult,laundry access,643
+2026-10-01,Single adult,transportation assistance,4289
+2026-08-01,Young adult,hygiene supplies,622
+2026-11-01,Young adult,phone access,220
+2026-10-01,Family with children,clothing,1333
+2026-03-01,Single adult,hygiene supplies,4424
+2026-05-01,Single adult,laundry access,4514
+2026-06-01,Family with children,transportation assistance,1214
+2026-09-01,Family with children,benefits screening,1245
+2026-02-01,Family with children,clothing,599
+2026-04-01,Family with children,phone access,1230
+2026-07-01,Family with children,meals,1314
+2026-10-01,Family with children,phone access,1327
+2026-02-01,Single adult,benefits screening,2253
+2026-11-01,Young adult,transportation assistance,219
+2026-11-01,Single adult,clothing,1605
+2026-10-01,Family with children,transportation assistance,1263
+2026-07-01,Single adult,meals,4446
+2026-09-01,Family with children,transportation assistance,1206
+2026-07-01,Young adult,laundry access,570
+2026-06-01,Single adult,meals,4283
+2026-04-01,Single adult,laundry access,4306
+2026-11-01,Young adult,benefits screening,227
+2026-07-01,Single adult,phone access,4416
+2026-09-01,Family with children,laundry access,1231
+2026-09-01,Family with children,identification replacement,1159
+2026-09-01,Family with children,clothing,1245
+2026-09-01,Single adult,laundry access,4203
+2026-05-01,Family with children,benefits screening,1316
+2026-08-01,Single adult,transportation assistance,4382
+2026-03-01,Single adult,laundry access,4555
+2026-05-01,Young adult,meals,651
+2026-11-01,Family with children,benefits screening,443
+2026-11-01,Single adult,phone access,1602
+2026-07-01,Single adult,hygiene supplies,4370
+2026-02-01,Young adult,phone access,356
+2026-08-01,Single adult,benefits screening,4527
+2026-06-01,Family with children,phone access,1215
+2026-09-01,Single adult,hygiene supplies,4282
+2026-02-01,Young adult,identification replacement,333
+2026-03-01,Young adult,identification replacement,603
+2026-11-01,Family with children,transportation assistance,468
+2026-02-01,Young adult,benefits screening,339
+2026-07-01,Young adult,transportation assistance,649
+2026-04-01,Single adult,meals,4311
+2026-07-01,Family with children,hygiene supplies,1265
+2026-02-01,Young adult,laundry access,333
+2026-09-01,Young adult,meals,632
+2026-05-01,Family with children,phone access,1297
+2026-05-01,Family with children,laundry access,1326
+2026-05-01,Young adult,hygiene supplies,662
+2026-05-01,Single adult,identification replacement,4578
+2026-09-01,Single adult,identification replacement,4296
+2026-04-01,Family with children,laundry access,1242
+2026-11-01,Young adult,clothing,232
+2026-04-01,Family with children,transportation assistance,1222
+2026-06-01,Family with children,clothing,1295
+2026-02-01,Single adult,transportation assistance,2227
+2026-04-01,Single adult,phone access,4398
+2026-09-01,Single adult,benefits screening,4308
+2026-04-01,Young adult,phone access,578
+2026-04-01,Single adult,identification replacement,4400
+2026-10-01,Young adult,identification replacement,661
+2026-07-01,Single adult,clothing,4420
+2026-11-01,Single adult,identification replacement,1605
+2026-05-01,Family with children,meals,1323
+2026-04-01,Young adult,benefits screening,602
+2026-07-01,Family with children,identification replacement,1254
+2026-02-01,Single adult,phone access,2177
+2026-08-01,Single adult,identification replacement,4431
+2026-03-01,Young adult,phone access,608
+2026-04-01,Family with children,clothing,1188
+2026-08-01,Single adult,phone access,4390
+2026-07-01,Young adult,clothing,636
+2026-10-01,Single adult,benefits screening,4265
+2026-05-01,Young adult,clothing,629
+2026-06-01,Single adult,laundry access,4262
+2026-09-01,Single adult,transportation assistance,4269
+2026-09-01,Family with children,meals,1200
+2026-06-01,Young adult,clothing,604
+2026-03-01,Family with children,phone access,1223
+2026-05-01,Young adult,transportation assistance,610
+2026-08-01,Young adult,benefits screening,607
+2026-07-01,Young adult,benefits screening,652
+2026-10-01,Young adult,meals,656
+2026-08-01,Single adult,laundry access,4517
+2026-03-01,Single adult,benefits screening,4407
+2026-04-01,Single adult,transportation assistance,4300
+2026-02-01,Family with children,benefits screening,585
+2026-06-01,Single adult,identification replacement,4240
+2026-02-01,Single adult,clothing,2228
+2026-06-01,Young adult,laundry access,601
+2026-10-01,Single adult,hygiene supplies,4420
+2026-04-01,Young adult,transportation assistance,566
+2026-09-01,Single adult,phone access,4192
+2026-08-01,Family with children,laundry access,1272
+2026-06-01,Single adult,benefits screening,4237
+2026-06-01,Single adult,clothing,4300
+2026-08-01,Family with children,hygiene supplies,1265
+2026-11-01,Family with children,meals,483
+2026-06-01,Family with children,identification replacement,1236
+2026-03-01,Family with children,transportation assistance,1215
+2026-05-01,Single adult,hygiene supplies,4541
+2026-10-01,Young adult,hygiene supplies,641
+2026-07-01,Family with children,clothing,1254
+2026-05-01,Family with children,transportation assistance,1332
+2026-09-01,Single adult,clothing,4335
+2026-07-01,Single adult,benefits screening,4362
+2026-02-01,Young adult,clothing,352
+2026-10-01,Family with children,meals,1276
+2026-06-01,Young adult,meals,592
+2026-05-01,Single adult,benefits screening,4559
+2026-07-01,Young adult,meals,609
+2026-07-01,Family with children,benefits screening,1256
+2026-11-01,Single adult,meals,1609
+2026-03-01,Single adult,meals,4507
+2026-03-01,Young adult,hygiene supplies,649
+2026-05-01,Single adult,meals,4491
+2026-08-01,Young adult,laundry access,609
+2026-06-01,Family with children,benefits screening,1249
+2026-02-01,Single adult,laundry access,2202
+2026-11-01,Young adult,identification replacement,238
+2026-03-01,Single adult,identification replacement,4409
+2026-07-01,Single adult,laundry access,4419
+2026-03-01,Family with children,benefits screening,1217
+2026-02-01,Family with children,transportation assistance,594
+2026-06-01,Young adult,phone access,612
+2026-06-01,Young adult,benefits screening,609
+2026-05-01,Young adult,benefits screening,643
+2026-08-01,Family with children,clothing,1294
+2026-04-01,Family with children,meals,1233
+2026-04-01,Young adult,identification replacement,590
+2026-09-01,Single adult,meals,4291
+2026-05-01,Single adult,clothing,4524
+2026-08-01,Single adult,hygiene supplies,4487
+2026-11-01,Family with children,phone access,454
+2026-02-01,Family with children,phone access,593
+2026-03-01,Young adult,laundry access,644
+2026-10-01,Single adult,clothing,4278
+2026-08-01,Family with children,transportation assistance,1281
+2026-03-01,Young adult,clothing,635
+2026-07-01,Young adult,identification replacement,654
+2026-05-01,Young adult,identification replacement,672
+2026-08-01,Young adult,phone access,576
+2026-11-01,Young adult,meals,214
+2026-09-01,Young adult,hygiene supplies,613
+2026-11-01,Family with children,identification replacement,458
+2026-10-01,Young adult,transportation assistance,640
+2026-05-01,Single adult,phone access,4582
+2026-11-01,Single adult,hygiene supplies,1553
+2026-11-01,Single adult,laundry access,1584
+2026-03-01,Family with children,clothing,1193
+2026-10-01,Single adult,phone access,4344
+2026-04-01,Young adult,clothing,565
+2026-06-01,Young adult,identification replacement,573
+2026-02-01,Single adult,hygiene supplies,2247
+2026-09-01,Young adult,benefits screening,624
+2026-05-01,Single adult,transportation assistance,4595
+2026-07-01,Family with children,phone access,1320
+2026-02-01,Young adult,meals,333
+2026-06-01,Young adult,transportation assistance,574
+2026-08-01,Young adult,identification replacement,610
+2026-06-01,Single adult,transportation assistance,4245
+2026-08-01,Family with children,benefits screening,1260
+2026-03-01,Single adult,clothing,4571
+2026-11-01,Family with children,hygiene supplies,469
+2026-02-01,Young adult,hygiene supplies,363
+2026-11-01,Family with children,laundry access,471
+2026-04-01,Family with children,identification replacement,1246
+2026-08-01,Family with children,phone access,1260
+2026-06-01,Family with children,laundry access,1204
+2026-08-01,Young adult,transportation assistance,627
+2026-04-01,Single adult,benefits screening,4254
+2026-03-01,Family with children,hygiene supplies,1201
+2026-10-01,Young adult,laundry access,660
+2026-03-01,Young adult,meals,654
+2026-11-01,Young adult,laundry access,223
+2026-11-01,Family with children,clothing,470
+2026-03-01,Family with children,laundry access,1202
+2026-02-01,Family with children,identification replacement,644
+2026-06-01,Single adult,phone access,4207
+2026-10-01,Family with children,benefits screening,1266
+2026-11-01,Single adult,transportation assistance,1649
+2026-06-01,Single adult,hygiene supplies,4258

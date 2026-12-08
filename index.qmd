@@ -1,12 +1,42 @@
 ---
-title: manuscript
+title: Dashboard for Demographics and Needs in New York City Homeless Shelters
+subtitle: "DSAN 6000: Big Data & Cloud Computing"
 authors:
   - name: Kylie King
-    affiliation: Georgetown Univeristy
+    affiliation: Georgetown Univeristy, M.S. Data Science and Analytics (DSAN)
     roles: writing
     corresponding: true
 bibliography: references.bib
 ---
+The referenced dashboard can be found at
+## Introduction
+The New York City homeless shelter system collects client-level data on daily shelter intakes. This data could provide useful insights on typical shelter clients and their needs, but the shelter system does not yet have a system for processing and analyzing that data easily. The following dashboard was constructed with anonymized data, to prototype a solution to this problem.
 
-## Section
-This is a simple placeholder for the manuscript's main document [@knuth84].
+## Data and Methods
+The data for this project consists of 111,000 client intake instances from February 2026 to November 2026. Each instance includes metadata such as the client's (anonymized) name, age, household type, number of children, circumstance, and immediate needs.
+
+This is a large amount of data, and that number will rapidly increase when the prototype is approved and launched. It must be able to handle hundreds of intakes per day and update cleanly. To support this scalability, the prototype was created using Apache Spark, a distributed processing engine that allows multiple computers to handle tasks at once. A Spark 'cluster' was created with one 'master' AWS EC2 instance, and three 'worker' instances. To increase speed and task volume, additional worker instances can be introduced. Through Spark, the dashboard will be able to handle the volume of intakes, quickly recalculate statistics, and update charts. 
+
+## Dashboard Walkthrough
+The first chart on the dashboard shows the most-requested immediate needs each month. This allows shelters to plan ahead for stocking resources and scheduling relevent mentors or screeners. 
+
+![Figure 1](images/needs_img.png)
+
+The second chart on the dashboard shows the number of intakes by household type. The bars on this chart can be selected to filter the Immediate Needs chart (Figure 1) and the following Total Monthly Intakes chart (Figure 3)
+
+![Figure 2](images/households.png)
+
+The third chart on the dashboard shows the number of intakes per month. It can be filtered using the Intakes by Household Type chart to display the number of intakes per month, by household type. This in particular will allow shelters to predict months with a high intake of families with children, which have different needs than single adults.
+![Figure 3](images/tot_intakes.png)
+![Figure 4](images/ya_intakes.png)
+![Figure 5](images/sa_intakes.png)
+![Figure 6](images/family_intakes.png)
+
+The fourth chart shows the distribution of ages for clients that check-in at the shelters. This will allow shelters to better understand their most common demographic of clients, and tailor their resources to their particular needs.
+![Figure 7](images/ages.png)
+
+The final chart on the dashboard shows the number of children taken in each month. This number is reported through adult clients, who list how many children they have. Shelters can use this information to identify times where there might be more children in the shelter, so they can provide age-appropriate resources. In the synthetic data, October and May have the highest child intakes. Similar findings on real-time data will be beneficial to shelters.
+![Figure 8](images/children.png)
+
+## Conclusion
+This dashboard prototype was created with static data, but will intake millions of real data points when launched. It will support analysis and preparation within the NYC homeless shelter system, allowing them to hire mentors, stock up on high-demand resources, prepare screening processes, and otherwise anticipate the needs of shelter clients. Additionally, they will be able to anticipate the particular needs of 'young adult' clients and 'family with children' clients, as their needs might be different than the more common 'single adult' clients. This dashboard could be used in the future to update weekly on incoming data, and could be referenced in weekly or monthly reports. 

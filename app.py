@@ -31,9 +31,9 @@ household_total_df = load_household_totals()
 
 # Making a household type filter
 household_colors = {
-    "Young adult": "#0077ff",
-    "Single adult": "#EF553B",
-    "Family with children": "#00CC96"
+    "Young adult": "#6aaaf4",
+    "Single adult": "#0076fd",
+    "Family with children": "#022db9"
 }
 
 fig_household = px.bar(
@@ -118,7 +118,7 @@ if not selected:
             "month": "Month",
             "intake_count": "Number of Intakes"
         },
-        color_discrete_sequence=["#636EFA"]
+        color_discrete_sequence=["#ff9011"]
     )
 
 # If household types are selected, show separate lines
@@ -236,7 +236,7 @@ fig_age = px.bar(
         "age": "Age",
         "count": "Number of Intakes"
     },
-    color_discrete_sequence=["#d769fc"]
+    color_discrete_sequence=["#ff9011"]
 )
 
 fig_age.update_layout(
@@ -270,7 +270,7 @@ fig_children = px.line(
         "month": "Month",
         "total_children": "Child Intakes"
     },
-    color_discrete_sequence=["#636EFA"]
+    color_discrete_sequence=["#ff9011"]
 )
 
 fig_children.update_layout(
