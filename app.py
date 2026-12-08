@@ -15,7 +15,8 @@ st.set_page_config(
 
 st.title("NYC Shelter Intake Needs and Demographics Dashboard")
 st.caption("""This tool can be used to investigate several trends, such as immeidate needs of clients by month,
-monthly intakes by household type, the ages of clients, and the number of children checked in each month.""")
+monthly intakes by household type, the ages of clients, and the number of children checked in each month. 
+Data from February 2026 and November 2026 are incomplete, so lower totals do not necessarily mean less need in those months.""")
 
 
 
@@ -161,7 +162,7 @@ available_months = sorted(needs_df["month"].unique())
 # pretty dropdown
 with month_dropdown_placeholder:
     selected_month = st.selectbox(
-        "Select Month",
+        "Select Month for Needs Chart",
         available_months,
         format_func=lambda x: pd.to_datetime(x).strftime("%B %Y")
     )

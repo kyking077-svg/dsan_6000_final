@@ -1,0 +1,26 @@
+project:
+  type: manuscript
+  output-dir: docs
+
+manuscript:
+  article: index.qmd
+  resources:
+    - data/aggregated/age_counts.csv
+    - data/aggregated/household_totals.csv
+    - data/aggregated/monthly_children.csv
+    - data/aggregated/monthly_intakes.csv
+    - data/aggregated/monthly_needs.csv
+
+format:
+  html:
+    comments:
+      hypothesis: true
+  docx: default
+  jats: default
+  pdf: default
+
+execute:
+  freeze: true
+
+
+
