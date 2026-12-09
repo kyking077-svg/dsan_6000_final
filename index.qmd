@@ -8,11 +8,12 @@ authors:
     roles: writing
     corresponding: true
 title-block-banner: "#6aaaf4"
+title-block-banner-color: "black"
 date: 2026-12-09
 date-format: long
 
 ---
-The referenced dashboard can be found at https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/
+The referenced dashboard can be found [here](https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/)
 
 ## Introduction
 The New York City homeless shelter system collects client-level data on daily shelter intakes. This data could provide useful insights on typical shelter clients and their needs, but the shelter system does not yet have a system for processing and analyzing that data easily. The following dashboard was constructed with anonymized data, to prototype a solution to this problem.
@@ -32,15 +33,21 @@ The second chart on the dashboard shows the number of intakes by household type.
 ![Figure 2](images/households.png)
 
 The third chart on the dashboard shows the number of intakes per month. It can be filtered using the Intakes by Household Type chart to display the number of intakes per month, by household type. This in particular will allow shelters to predict months with a high intake of families with children, which have different needs than single adults.
+
 ![Figure 3](images/tot_intakes.png)
+
 ![Figure 4](images/ya_intakes.png)
+
 ![Figure 5](images/sa_intakes.png)
+
 ![Figure 6](images/family_intakes.png)
 
 The fourth chart shows the distribution of ages for clients that check-in at the shelters. This will allow shelters to better understand their most common demographic of clients, and tailor their resources to their particular needs.
+
 ![Figure 7](images/ages.png)
 
 The final chart on the dashboard shows the number of children taken in each month. This number is reported through adult clients, who list how many children they have. Shelters can use this information to identify times where there might be more children in the shelter, so they can provide age-appropriate resources. In the synthetic data, October and May have the highest child intakes. Similar findings on real-time data will be beneficial to shelters.
+
 ![Figure 8](images/children.png)
 
 ## Conclusion

@@ -53,8 +53,19 @@ ul.task-list li input[type="checkbox"] {
 </script>
 <style>
 
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: black;
+      }
+
       .quarto-title-block .quarto-title-banner {
-        background: #6aaaf4;
+        color: black;
+background: #6aaaf4;
       }
 </style>
 
@@ -108,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
               </div>
       </div>
       <div class="quarto-title-meta-column-end quarto-other-formats-target">
-      <div class="quarto-alternate-formats"><div class="quarto-title-meta-heading">Other Formats</div><div class="quarto-title-meta-contents"><p><a href="index.docx"><i class="bi bi-file-word"></i>MS Word</a></p></div><div class="quarto-title-meta-contents"><p><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></p></div><div class="quarto-title-meta-contents"><p><a href="index-meca.zip" data-meca-link="true"><i class="bi bi-archive"></i>MECA Bundle</a></p></div></div></div>
+      <div class="quarto-alternate-formats"><div class="quarto-title-meta-heading">Other Formats</div><div class="quarto-title-meta-contents"><p><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF</a></p></div></div></div>
     </div>
 
 
@@ -137,7 +148,7 @@ ul.task-list li input[type="checkbox"] {
   
 
 
-<p>The referenced dashboard can be found at https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/</p>
+<p>The referenced dashboard can be found <a href="https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/">here</a></p>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
 <p>The New York City homeless shelter system collects client-level data on daily shelter intakes. This data could provide useful insights on typical shelter clients and their needs, but the shelter system does not yet have a system for processing and analyzing that data easily. The following dashboard was constructed with anonymized data, to prototype a solution to this problem.</p>
@@ -163,9 +174,45 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Figure 2</figcaption>
 </figure>
 </div>
-<p>The third chart on the dashboard shows the number of intakes per month. It can be filtered using the Intakes by Household Type chart to display the number of intakes per month, by household type. This in particular will allow shelters to predict months with a high intake of families with children, which have different needs than single adults. <img src="images/tot_intakes.png" class="img-fluid" alt="Figure 3"> <img src="images/ya_intakes.png" class="img-fluid" alt="Figure 4"> <img src="images/sa_intakes.png" class="img-fluid" alt="Figure 5"> <img src="images/family_intakes.png" class="img-fluid" alt="Figure 6"></p>
-<p>The fourth chart shows the distribution of ages for clients that check-in at the shelters. This will allow shelters to better understand their most common demographic of clients, and tailor their resources to their particular needs. <img src="images/ages.png" class="img-fluid" alt="Figure 7"></p>
-<p>The final chart on the dashboard shows the number of children taken in each month. This number is reported through adult clients, who list how many children they have. Shelters can use this information to identify times where there might be more children in the shelter, so they can provide age-appropriate resources. In the synthetic data, October and May have the highest child intakes. Similar findings on real-time data will be beneficial to shelters. <img src="images/children.png" class="img-fluid" alt="Figure 8"></p>
+<p>The third chart on the dashboard shows the number of intakes per month. It can be filtered using the Intakes by Household Type chart to display the number of intakes per month, by household type. This in particular will allow shelters to predict months with a high intake of families with children, which have different needs than single adults.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/tot_intakes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figure 3"><img src="images/tot_intakes.png" class="img-fluid figure-img" alt="Figure 3"></a></p>
+<figcaption>Figure 3</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ya_intakes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figure 4"><img src="images/ya_intakes.png" class="img-fluid figure-img" alt="Figure 4"></a></p>
+<figcaption>Figure 4</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/sa_intakes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figure 5"><img src="images/sa_intakes.png" class="img-fluid figure-img" alt="Figure 5"></a></p>
+<figcaption>Figure 5</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/family_intakes.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figure 6"><img src="images/family_intakes.png" class="img-fluid figure-img" alt="Figure 6"></a></p>
+<figcaption>Figure 6</figcaption>
+</figure>
+</div>
+<p>The fourth chart shows the distribution of ages for clients that check-in at the shelters. This will allow shelters to better understand their most common demographic of clients, and tailor their resources to their particular needs.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/ages.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figure 7"><img src="images/ages.png" class="img-fluid figure-img" alt="Figure 7"></a></p>
+<figcaption>Figure 7</figcaption>
+</figure>
+</div>
+<p>The final chart on the dashboard shows the number of children taken in each month. This number is reported through adult clients, who list how many children they have. Shelters can use this information to identify times where there might be more children in the shelter, so they can provide age-appropriate resources. In the synthetic data, October and May have the highest child intakes. Similar findings on real-time data will be beneficial to shelters.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/children.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Figure 8"><img src="images/children.png" class="img-fluid figure-img" alt="Figure 8"></a></p>
+<figcaption>Figure 8</figcaption>
+</figure>
+</div>
 </section>
 <section id="conclusion" class="level2">
 <h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
