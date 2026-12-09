@@ -1,14 +1,19 @@
 ---
 title: Dashboard for Demographics and Needs in New York City Homeless Shelters
 subtitle: "DSAN 6000: Big Data & Cloud Computing"
+
 authors:
   - name: Kylie King
     affiliation: Georgetown Univeristy, M.S. Data Science and Analytics (DSAN)
     roles: writing
     corresponding: true
-bibliography: references.bib
+title-block-banner: "#6aaaf4"
+date: 2026-12-09
+date-format: long
+
 ---
-The referenced dashboard can be found at
+The referenced dashboard can be found at https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/
+
 ## Introduction
 The New York City homeless shelter system collects client-level data on daily shelter intakes. This data could provide useful insights on typical shelter clients and their needs, but the shelter system does not yet have a system for processing and analyzing that data easily. The following dashboard was constructed with anonymized data, to prototype a solution to this problem.
 

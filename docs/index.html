@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="dcterms.date" content="2026-12-09">
 
-<title>manuscript</title>
+<title>Dashboard for Demographics and Needs in New York City Homeless Shelters</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,26 +27,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/clipboard/clipboard.min.js"></script>
@@ -60,18 +42,30 @@ div.csl-indent {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-92e31fa1f4839dfbfde6c8304b7dc4cc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script async="" src="https://hypothes.is/embed.js"></script>
 <script>
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     document.body.classList.add('hypothesis-enabled');
   });
 </script>
+<style>
+
+      .quarto-title-block .quarto-title-banner {
+        background: #6aaaf4;
+      }
+</style>
 
 
-<meta name="citation_title" content="manuscript">
+<meta name="citation_title" content="Dashboard for Demographics and Needs in New York City Homeless Shelters">
 <meta name="citation_author" content="Kylie King">
+<meta name="citation_publication_date" content="2026-12-09">
+<meta name="citation_cover_date" content="2026-12-09">
+<meta name="citation_year" content="2026">
+<meta name="citation_online_date" content="2026-12-09">
 <meta name="citation_language" content="en">
-<meta name="citation_reference" content="citation_title=Literate programming; citation_author=Donald E. Knuth; citation_publication_date=1984-05; citation_cover_date=1984-05; citation_year=1984; citation_fulltext_html_url=https://doi.org/10.1093/comjnl/27.2.97; citation_issue=2; citation_doi=10.1093/comjnl/27.2.97; citation_issn=0010-4620; citation_volume=27; citation_firstpage=97; citation_lastpage=111; citation_journal_title=Comput. J.; citation_publisher=Oxford University Press, Inc.;">
 </head>
 
 <body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -79,7 +73,8 @@ div.csl-indent {
 <header id="title-block-header" class="quarto-title-block default toc-left page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">manuscript</h1>
+      <h1 class="title">Dashboard for Demographics and Needs in New York City Homeless Shelters</h1>
+            <p class="subtitle lead">DSAN 6000: Big Data &amp; Cloud Computing</p>
           </div>
 
     
@@ -94,7 +89,7 @@ div.csl-indent {
           </div>
                 <div class="quarto-title-meta-contents">
                     <p class="affiliation">
-                        Georgetown Univeristy
+                        Georgetown Univeristy, M.S. Data Science and Analytics (DSAN)
                       </p>
                   </div>
                     </div>
@@ -102,6 +97,12 @@ div.csl-indent {
         <div class="quarto-title-meta">
 
                       
+                <div>
+            <div class="quarto-title-meta-heading">Published</div>
+            <div class="quarto-title-meta-contents">
+              <p class="date">December 9, 2026</p>
+            </div>
+          </div>
           
                 
               </div>
@@ -120,7 +121,10 @@ div.csl-indent {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">Section</a></li>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#data-and-methods" id="toc-data-and-methods" class="nav-link" data-scroll-target="#data-and-methods">Data and Methods</a></li>
+  <li><a href="#dashboard-walkthrough" id="toc-dashboard-walkthrough" class="nav-link" data-scroll-target="#dashboard-walkthrough">Dashboard Walkthrough</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
   </ul>
 <div class="quarto-alternate-notebooks"><h2>Notebooks</h2><ul><li><a href="final-preview.html"><i class="bi bi-journal-code"></i>Process Notes</a></li></ul></div></nav>
 </div>
@@ -133,17 +137,42 @@ div.csl-indent {
   
 
 
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">Section</h2>
-<p>This is a simple placeholder for the manuscript’s main document <span class="citation" data-cites="knuth84">(<a href="#ref-knuth84" role="doc-biblioref">Knuth 1984</a>)</span>.</p>
-
+<p>The referenced dashboard can be found at https://kyking077-svg-dsan-6000-final-app-ayslxn.streamlit.app/</p>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>The New York City homeless shelter system collects client-level data on daily shelter intakes. This data could provide useful insights on typical shelter clients and their needs, but the shelter system does not yet have a system for processing and analyzing that data easily. The following dashboard was constructed with anonymized data, to prototype a solution to this problem.</p>
+</section>
+<section id="data-and-methods" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-methods">Data and Methods</h2>
+<p>The data for this project consists of 111,000 client intake instances from February 2026 to November 2026. Each instance includes metadata such as the client’s (anonymized) name, age, household type, number of children, circumstance, and immediate needs.</p>
+<p>This is a large amount of data, and that number will rapidly increase when the prototype is approved and launched. It must be able to handle hundreds of intakes per day and update cleanly. To support this scalability, the prototype was created using Apache Spark, a distributed processing engine that allows multiple computers to handle tasks at once. A Spark ‘cluster’ was created with one ‘master’ AWS EC2 instance, and three ‘worker’ instances. To increase speed and task volume, additional worker instances can be introduced. Through Spark, the dashboard will be able to handle the volume of intakes, quickly recalculate statistics, and update charts.</p>
+</section>
+<section id="dashboard-walkthrough" class="level2">
+<h2 class="anchored" data-anchor-id="dashboard-walkthrough">Dashboard Walkthrough</h2>
+<p>The first chart on the dashboard shows the most-requested immediate needs each month. This allows shelters to plan ahead for stocking resources and scheduling relevent mentors or screeners.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/needs_img.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure 1"><img src="images/needs_img.png" class="img-fluid figure-img" alt="Figure 1"></a></p>
+<figcaption>Figure 1</figcaption>
+</figure>
+</div>
+<p>The second chart on the dashboard shows the number of intakes by household type. The bars on this chart can be selected to filter the Immediate Needs chart (Figure 1) and the following Total Monthly Intakes chart (Figure 3)</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/households.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure 2"><img src="images/households.png" class="img-fluid figure-img" alt="Figure 2"></a></p>
+<figcaption>Figure 2</figcaption>
+</figure>
+</div>
+<p>The third chart on the dashboard shows the number of intakes per month. It can be filtered using the Intakes by Household Type chart to display the number of intakes per month, by household type. This in particular will allow shelters to predict months with a high intake of families with children, which have different needs than single adults. <img src="images/tot_intakes.png" class="img-fluid" alt="Figure 3"> <img src="images/ya_intakes.png" class="img-fluid" alt="Figure 4"> <img src="images/sa_intakes.png" class="img-fluid" alt="Figure 5"> <img src="images/family_intakes.png" class="img-fluid" alt="Figure 6"></p>
+<p>The fourth chart shows the distribution of ages for clients that check-in at the shelters. This will allow shelters to better understand their most common demographic of clients, and tailor their resources to their particular needs. <img src="images/ages.png" class="img-fluid" alt="Figure 7"></p>
+<p>The final chart on the dashboard shows the number of children taken in each month. This number is reported through adult clients, who list how many children they have. Shelters can use this information to identify times where there might be more children in the shelter, so they can provide age-appropriate resources. In the synthetic data, October and May have the highest child intakes. Similar findings on real-time data will be beneficial to shelters. <img src="images/children.png" class="img-fluid" alt="Figure 8"></p>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>This dashboard prototype was created with static data, but will intake millions of real data points when launched. It will support analysis and preparation within the NYC homeless shelter system, allowing them to hire mentors, stock up on high-demand resources, prepare screening processes, and otherwise anticipate the needs of shelter clients. Additionally, they will be able to anticipate the particular needs of ‘young adult’ clients and ‘family with children’ clients, as their needs might be different than the more common ‘single adult’ clients. This dashboard could be used in the future to update weekly on incoming data, and could be referenced in weekly or monthly reports.</p>
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
-<div id="ref-knuth84" class="csl-entry" role="listitem">
-Knuth, Donald E. 1984. <span>“Literate Programming.”</span> <em>Comput. J.</em> (USA) 27 (2): 97–111. <a href="https://doi.org/10.1093/comjnl/27.2.97">https://doi.org/10.1093/comjnl/27.2.97</a>.
-</div>
-</div></section></div></main>
+</main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -622,6 +651,38 @@ Knuth, Donald E. 1984. <span>“Literate Programming.”</span> <em>Comput. J.</
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
